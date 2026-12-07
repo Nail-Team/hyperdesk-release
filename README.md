@@ -11,13 +11,13 @@
 
 用手机或另一台电脑，随时直连你的 Windows 主机——流畅办公、远程游戏、扫码秒连、远程唤醒与高速文件传输一步到位。
 
-[官方网站](https://nail-team.github.io/hyperdesk-release/) · [立即下载](#立即下载) · [v2.5.0 全新升级](#v250-全新升级亮点) · [核心特性](#核心特性) · [快速上手](#快速上手) · [问题反馈](https://github.com/Nail-Team/hyperdesk-release/issues)
+[官方网站](https://nail-team.github.io/hyperdesk-release/) · [立即下载](#立即下载) · [v2.5.3 更新](#v253-更新) · [v2.5.0 全新升级](#v250-全新升级亮点) · [核心特性](#核心特性) · [快速上手](#快速上手) · [问题反馈](https://github.com/Nail-Team/hyperdesk-release/issues)
 
 </div>
 
 ## 立即下载
 
-前往 [Releases 最新版本页面](https://github.com/Nail-Team/hyperdesk-release/releases/latest) 获取 **v2.5.0** 客户端安装包，或点击下方直链下载：
+前往 [Releases 最新版本页面](https://github.com/Nail-Team/hyperdesk-release/releases/latest) 获取 **v2.5.3** 客户端安装包，或点击下方直链下载：
 
 | 平台 | 文件名 | 说明 | 下载 |
 | :--- | :--- | :--- | :--- |
@@ -26,6 +26,12 @@
 | **Android 客户端** | `hyperdesk-android-arm64.apk` | 64 位安卓手机 / 平板 / 折叠屏控制端，支持硬件低延迟解码、AAudio 音频、扫码直连与多指手势 | [下载 APK](https://github.com/Nail-Team/hyperdesk-release/releases/latest/download/hyperdesk-android-arm64.apk) |
 
 > **提示**：Windows 桌面版同时支持作为**被控端**（被其他设备远程控制）和**控制端**（远程控制其他主机），安装一个程序即可满足双向需求。
+
+## v2.5.3 更新
+
+* **v2.5.1**：消除虚拟光标漂移，修复 5G 广域网 CWND 崩溃与 Intel Arc 编码器卡死；清理 Flutter 手势状态残留复位。
+* **v2.5.2**：7 项审计修复，5G ABR 与路由重置调优，新增 FPS 模式与 120Hz 合并，广域网音频改为 24kHz 单声道。
+* **v2.5.3**：修复 Windows 关闭/托盘 HWND 冻结，彻底消除虚拟/真实光标漂移。
 
 ## v2.5.0 全新升级亮点
 

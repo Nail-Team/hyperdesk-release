@@ -103,14 +103,14 @@ Windows / Mac 版装一个程序就能既当被控端又当控制端，手机装
 
 ## 立即下载
 
-前往 [Releases 最新版本页面](https://github.com/Nail-Team/hyperdesk-release/releases/latest) 获取 **v2.6.0** 客户端安装包（Windows / Android；macOS / iOS 暂为 v2.5.6），或点击下方直链下载：
+前往 [Releases 最新版本页面](https://github.com/Nail-Team/hyperdesk-release/releases/latest) 获取 **v2.7.4** 客户端安装包（Windows / Android；macOS / iOS 暂为 v2.7.2），或点击下方直链下载：
 
 | 平台 | 文件名 | 大小 | 说明 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows 安装版（推荐）v2.6.0** | `HyperDesk-Setup-x64.exe` | 30.29 MB | 简体中文安装向导，主控 / 被控二合一，自带运行库，内置 120Hz 虚拟显示器驱动与后台系统服务（支持锁屏 / UAC / WOL 唤醒） | [下载安装版](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-Setup-x64.exe) |
-| **macOS 版 v2.5.6** | `HyperDesk-macOS-arm64.dmg` | 45.81 MB | Apple 芯片 Mac 主控 / 被控二合一；首次打开如被系统拦截，右键点击应用选择「打开」即可 | [下载 DMG](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-macOS-arm64.dmg) |
-| **Android 客户端 v2.6.0** | `hyperdesk-android-arm64.apk` | 39.63 MB | 64 位安卓手机 / 平板 / 折叠屏控制端，支持硬件低延迟解码、扫码直连与多指手势 | [下载 APK](https://id5xvc7fmc9gjk.1yunpan.com/hyperdesk-android-arm64.apk) |
-| **iOS 客户端 v2.5.6** | `HyperDesk-iOS-arm64.ipa` | 29.57 MB | iPhone / iPad 控制端；IPA 需通过 AltStore、Sideloadly 等工具自签安装 | [下载 IPA](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-iOS-arm64.ipa) |
+| **Windows 安装版（推荐）v2.7.4** | `HyperDesk-Setup-x64.exe` | 30.43 MB | 简体中文安装向导，主控 / 被控二合一，自带运行库，内置 120Hz 虚拟显示器驱动与后台系统服务（支持锁屏 / UAC / WOL 唤醒） | [下载安装版](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-Setup-x64.exe) |
+| **macOS 版 v2.7.2** | `HyperDesk-macOS-arm64.dmg` | 45.94 MB | Apple 芯片 Mac 主控 / 被控二合一；首次打开如被系统拦截，右键点击应用选择「打开」即可 | [下载 DMG](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-macOS-arm64.dmg) |
+| **Android 客户端 v2.7.4** | `hyperdesk-android-arm64.apk` | 39.84 MB | 64 位安卓手机 / 平板 / 折叠屏控制端，支持硬件低延迟解码、扫码直连与多指手势 | [下载 APK](https://id5xvc7fmc9gjk.1yunpan.com/hyperdesk-android-arm64.apk) |
+| **iOS 客户端 v2.7.2** | `HyperDesk-iOS-arm64.ipa` | 29.65 MB | iPhone / iPad 控制端；IPA 需通过 AltStore、Sideloadly 等工具自签安装 | [下载 IPA](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-iOS-arm64.ipa) |
 
 > **提示**：Windows / macOS 桌面版同时支持作为**被控端**（被其他设备远程控制）和**控制端**（远程控制其他主机），安装一个程序即可满足双向需求。
 >
@@ -160,6 +160,9 @@ Windows / Mac 版装一个程序就能既当被控端又当控制端，手机装
 
 ## 版本更新
 
+* **v2.7.4**（Windows / Android）：修复 Intel 显卡编码码率异常，弱网带宽调度更稳，连接更可靠。
+* **v2.7.3**（Windows / Android，macOS / iOS 暂为 v2.7.2）：应用内更新不再下载到缓存旧包；画面编码与码率优化，弱网更稳；连接路径判断更准。
+* **v2.7.2**（四端统一）：连接策略云端统一调度，代理/企业网络下自动回退更稳；广域网与局域网流畅度优化，局域网恢复高帧率体验；界面视觉升级，远控悬浮面板更精致；音频更清晰稳定。
 * **v2.6.0**（Windows / Android，macOS / iOS 暂为 v2.5.6）：注册与登录改为滑块验证，国内网络加载更稳；账号与连接安全性全面增强；企业网络下连接更可靠，中继与弱网传输更稳；端口转发与异地组网稳定性修复；Windows 播放更流畅省电。
 * **v2.5.6**：版本更新提醒修复，升级时自动跳转对应平台的下载链接。
 * **v2.5.5**：中继与弱网画质收敛优化（按路径自动收敛画质、静止画面精修、高延迟不再反复卡顿）；诊断日志改为会话后自动增量上传，移除手动上传入口，用户协议与隐私政策同步更新。

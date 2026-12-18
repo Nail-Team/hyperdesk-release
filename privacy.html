@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>HyperDesk 隐私政策</title>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@5.0.0/lib/Normal/MiSans-Regular.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@5.0.0/lib/Normal/MiSans-Medium.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/misans@5.0.0/lib/Normal/MiSans-Semibold.min.css" />
+  <style>
+    :root { --canvas:#FAFAFB; --surface:#FFFFFF; --ink:#0C0D10; --ink-2:#4A4D57; --ink-3:#7A7E8B; --hairline:rgba(12,13,16,.085); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--canvas); color:var(--ink); font-family:"MiSans",-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; -webkit-font-smoothing:antialiased; }
+    .wrap { max-width:820px; margin:0 auto; padding:clamp(24px,5vw,56px) clamp(16px,4vw,32px) 64px; }
+    .brand { font-size:13px; letter-spacing:.14em; font-weight:600; color:var(--ink-3); text-decoration:none; }
+    .card { background:var(--surface); border:1px solid var(--hairline); border-radius:16px; padding:clamp(24px,5vw,44px); margin-top:20px; }
+    h1 { font-size:clamp(24px,4vw,32px); margin:0 0 8px; font-weight:700; }
+    .meta { color:var(--ink-3); font-size:13px; margin:0 0 24px; }
+    h2 { font-size:16px; margin:28px 0 8px; font-weight:600; }
+    p { font-size:15px; line-height:1.82; color:var(--ink-2); margin:0 0 12px; }
+    footer { text-align:center; color:var(--ink-3); font-size:12px; margin-top:28px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="brand" href="/">NAIL TEAM</a>
+    <div class="card">
+      <h1>HyperDesk 隐私政策</h1>
+      <p class="meta">更新日期：2026 年 12 月</p>
+      <p>HyperDesk 高度重视您的个人隐私与数据安全。本隐私政策说明我们如何收集、使用和保护您的信息。</p>
+      <h2>1. 零画面留存原则</h2>
+      <p>远程桌面画面、音频流、剪贴板内容、文件传输数据及键盘鼠标输入均采用端到端加密，在控制端与被控端之间点对点传输（或经加密 UDP 中继转发）。服务端不具备解密密钥，也不会存储、录制或分析您的屏幕画面与操作内容。</p>
+      <h2>2. 我们收集的必要信息</h2>
+      <p>- 账号信息：注册及登录所需的手机号、可选昵称及加密后的密码摘要。<br>- 设备元数据：用于跨端发现与 P2P 建连的设备名称、操作系统版本、GPU 型号及局域网/公网候选地址。<br>- 诊断日志：每次远程连接会话结束后自动在后台增量上传脱敏后的运行诊断信息（仅含链路质量、编解码参数、错误码与基础版本信息，绝不包含屏幕画面、音频、文件、剪贴板或输入操作内容），仅用于故障排查与画质优化。</p>
+      <h2>3. 数据安全与权限说明</h2>
+      <p>移动端与桌面端仅在您使用对应功能时申请必要权限（如网络、扫码相机、文件读写、桌面录制与输入辅助权限）。您可以随时在系统设置中撤回授权，或在应用设置中退出登录。</p>
+      <h2>4. 联系与查阅</h2>
+      <p>您可随时在「设置 -&gt; 关于与协议」中重新查阅本隐私政策与用户服务协议。</p>
+    </div>
+    <footer>© Nail Team · nailteam.cn</footer>
+  </div>
+</body>
+</html>

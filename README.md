@@ -103,13 +103,13 @@ Windows / Mac 版装一个程序就能既当被控端又当控制端，手机装
 
 ## 立即下载
 
-前往 [Releases 最新版本页面](https://github.com/Nail-Team/hyperdesk-release/releases/latest) 获取 **v3.0.2** 客户端安装包（Windows / Android；macOS v3.0.0，iOS 暂为 v2.7.2），或点击下方直链下载：
+前往 [Releases 最新版本页面](https://github.com/Nail-Team/hyperdesk-release/releases/latest) 获取 **v3.0.3** 客户端安装包（Windows / Android；macOS v3.0.0，iOS 暂为 v2.7.2），或点击下方直链下载：
 
 | 平台 | 文件名 | 大小 | 说明 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows 安装版（推荐）v3.0.2** | `HyperDesk-Setup-x64-v3.0.2.exe` | 30.71 MB | 简体中文安装向导，主控 / 被控二合一，自带运行库，内置 120Hz 虚拟显示器驱动与后台系统服务（支持锁屏 / UAC / WOL 唤醒） | [下载安装版](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-Setup-x64-v3.0.2.exe) |
+| **Windows 安装版（推荐）v3.0.3** | `HyperDesk-Setup-x64-v3.0.3.exe` | 30.71 MB | 简体中文安装向导，主控 / 被控二合一，自带运行库，内置 120Hz 虚拟显示器驱动与后台系统服务（支持锁屏 / UAC / WOL 唤醒） | [下载安装版](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-Setup-x64-v3.0.3.exe) |
 | **macOS 版 v3.0.0** | `HyperDesk-macOS-arm64-v3.0.0.dmg` | 46.83 MB | Apple 芯片 Mac 主控 / 被控二合一；首次打开如被系统拦截，右键点击应用选择「打开」即可 | [下载 DMG](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-macOS-arm64-v3.0.0.dmg) |
-| **Android 客户端 v3.0.2** | `hyperdesk-android-arm64-v3.0.2.apk` | 40.36 MB | 64 位安卓手机 / 平板 / 折叠屏控制端，支持硬件低延迟解码、扫码直连与多指手势 | [下载 APK](https://id5xvc7fmc9gjk.1yunpan.com/hyperdesk-android-arm64-v3.0.2.apk) |
+| **Android 客户端 v3.0.3** | `hyperdesk-android-arm64-v3.0.3.apk` | 40.36 MB | 64 位安卓手机 / 平板 / 折叠屏控制端，支持硬件低延迟解码、扫码直连与多指手势 | [下载 APK](https://id5xvc7fmc9gjk.1yunpan.com/hyperdesk-android-arm64-v3.0.3.apk) |
 | **iOS 客户端 v2.7.2** | `HyperDesk-iOS-arm64.ipa` | 29.65 MB | iPhone / iPad 控制端；IPA 需通过 AltStore、Sideloadly 等工具自签安装 | [下载 IPA](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-iOS-arm64.ipa) |
 
 > **提示**：Windows / macOS 桌面版同时支持作为**被控端**（被其他设备远程控制）和**控制端**（远程控制其他主机），安装一个程序即可满足双向需求。
@@ -159,6 +159,10 @@ Windows / Mac 版装一个程序就能既当被控端又当控制端，手机装
 * **免费版有什么限制？** 免费注册用户可使用 1080p@60Hz 纯 P2P 直连；120Hz 高刷、2K/4K 超清、虚拟屏物理息屏、AV1 编码、内网穿透中继加速、异地组网多节点需高级许可。
 
 ## 版本更新
+
+* **v3.0.3**（Windows / Android）：修复连上却不出画面、黑屏不恢复的问题，复杂网络下连接更稳。
+* **v3.0.2**（Windows / Android）：新增网络唤醒网关，可通过 OpenWrt/NAS/Docker 远程唤醒局域网电脑。
+* **v3.0.1**（Windows / Android）：修复安卓中继标识显示，优化网络检测与主机空闲流畅度。
 
 * **v3.0.0**（Windows / Android）：修复光标流重传，协助链接页面样式与官网统一。
 * **v2.8.0**（Windows / Android）：新增邮箱验证码注册与登录，账号找回更方便；文件传输更快，移动端传输进度显示统一。

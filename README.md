@@ -103,14 +103,13 @@ Windows / Mac 版装一个程序就能既当被控端又当控制端，手机装
 
 ## 立即下载
 
-前往官网 [nailteam.cn](https://nailteam.cn) 获取 **v3.0.1** 客户端安装包（Windows / Android；macOS v3.0.0，iOS 暂为 v2.7.2），或点击下方直链下载：
+前往 [Releases 最新版本页面](https://github.com/Nail-Team/hyperdesk-release/releases/latest) 获取 **v3.0.2** 客户端安装包（Windows / Android；macOS v3.0.0，iOS 暂为 v2.7.2），或点击下方直链下载：
 
 | 平台 | 文件名 | 大小 | 说明 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows 安装版（推荐）v3.0.1** | `HyperDesk-Setup-x64-v3.0.1.exe` | 30.69 MB | 简体中文安装向导，主控 / 被控二合一，自带运行库，内置 120Hz 虚拟显示器驱动与后台系统服务（支持锁屏 / UAC / WOL 唤醒） | [下载安装版](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-Setup-x64-v3.0.1.exe) |
-| **Windows 商店版 v3.0.1（审核中）** | 微软商店 | — | 受微软商店政策限制，商店版无虚拟显示器扩展（超级屏/防窥屏），开机未登录/锁屏不能被远程连接；主控、文件传输、剪贴板正常。需要完整功能的被控电脑请下载上方官网安装版（推荐） | [微软商店](https://apps.microsoft.com/detail/9PFWVKHRGNJ2) |
+| **Windows 安装版（推荐）v3.0.2** | `HyperDesk-Setup-x64-v3.0.2.exe` | 30.71 MB | 简体中文安装向导，主控 / 被控二合一，自带运行库，内置 120Hz 虚拟显示器驱动与后台系统服务（支持锁屏 / UAC / WOL 唤醒） | [下载安装版](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-Setup-x64-v3.0.2.exe) |
 | **macOS 版 v3.0.0** | `HyperDesk-macOS-arm64-v3.0.0.dmg` | 46.83 MB | Apple 芯片 Mac 主控 / 被控二合一；首次打开如被系统拦截，右键点击应用选择「打开」即可 | [下载 DMG](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-macOS-arm64-v3.0.0.dmg) |
-| **Android 客户端 v3.0.1** | `hyperdesk-android-arm64-v3.0.1.apk` | 40.29 MB | 64 位安卓手机 / 平板 / 折叠屏控制端，支持硬件低延迟解码、扫码直连与多指手势 | [下载 APK](https://id5xvc7fmc9gjk.1yunpan.com/hyperdesk-android-arm64-v3.0.1.apk) |
+| **Android 客户端 v3.0.2** | `hyperdesk-android-arm64-v3.0.2.apk` | 40.36 MB | 64 位安卓手机 / 平板 / 折叠屏控制端，支持硬件低延迟解码、扫码直连与多指手势 | [下载 APK](https://id5xvc7fmc9gjk.1yunpan.com/hyperdesk-android-arm64-v3.0.2.apk) |
 | **iOS 客户端 v2.7.2** | `HyperDesk-iOS-arm64.ipa` | 29.65 MB | iPhone / iPad 控制端；IPA 需通过 AltStore、Sideloadly 等工具自签安装 | [下载 IPA](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-iOS-arm64.ipa) |
 
 > **提示**：Windows / macOS 桌面版同时支持作为**被控端**（被其他设备远程控制）和**控制端**（远程控制其他主机），安装一个程序即可满足双向需求。

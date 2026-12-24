@@ -103,13 +103,13 @@ Windows / Mac 版装一个程序就能既当被控端又当控制端，手机装
 
 ## 立即下载
 
-前往 [Releases 最新版本页面](https://github.com/Nail-Team/hyperdesk-release/releases/latest) 获取 **v3.1.0** 客户端安装包（v3.2.5 存在问题已撤回）（Windows / Android；macOS v3.0.0，iOS v3.0.3），或点击下方直链下载：
+前往 [Releases 最新版本页面](https://github.com/Nail-Team/hyperdesk-release/releases/latest) 获取 **v3.2.7** 客户端安装包（v3.2.5 存在问题曾撤回，v3.2.7 为修复版）（Windows / Android；macOS v3.0.0，iOS v3.0.3），或点击下方直链下载：
 
 | 平台 | 文件名 | 大小 | 说明 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Windows 安装版（推荐）v3.1.0** | `HyperDesk-Setup-x64-v3.1.0.exe` | 30.74 MB | 简体中文安装向导，主控 / 被控二合一，自带运行库，内置 120Hz 虚拟显示器驱动与后台系统服务（支持锁屏 / UAC / WOL 唤醒） | [下载安装版](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-Setup-x64-v3.1.0.exe) |
+| **Windows 安装版（推荐）v3.2.7** | `HyperDesk-Setup-x64-v3.2.7.exe` | 30.88 MB | 简体中文安装向导，主控 / 被控二合一，自带运行库，内置 120Hz 虚拟显示器驱动与后台系统服务（支持锁屏 / UAC / WOL 唤醒） | [下载安装版](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-Setup-x64-v3.2.7.exe) |
 | **macOS 版 v3.0.0** | `HyperDesk-macOS-arm64-v3.0.0.dmg` | 46.83 MB | Apple 芯片 Mac 主控 / 被控二合一；首次打开如被系统拦截，右键点击应用选择「打开」即可 | [下载 DMG](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-macOS-arm64-v3.0.0.dmg) |
-| **Android 客户端 v3.1.0** | `hyperdesk-android-arm64-v3.1.0.apk` | 40.50 MB | 64 位安卓手机 / 平板 / 折叠屏控制端，支持硬件低延迟解码、扫码直连与多指手势 | [下载 APK](https://id5xvc7fmc9gjk.1yunpan.com/hyperdesk-android-arm64-v3.1.0.apk) |
+| **Android 客户端 v3.2.7** | `hyperdesk-android-arm64-v3.2.7.apk` | 40.70 MB | 64 位安卓手机 / 平板 / 折叠屏控制端，支持硬件低延迟解码、扫码直连与多指手势 | [下载 APK](https://id5xvc7fmc9gjk.1yunpan.com/hyperdesk-android-arm64-v3.2.7.apk) |
 | **iOS 客户端 v3.0.3** | `HyperDesk-iOS-arm64-v3.0.3.ipa` | 29.95 MB | iPhone / iPad 控制端；IPA 需通过 AltStore、Sideloadly 等工具自签安装 | [下载 IPA](https://id5xvc7fmc9gjk.1yunpan.com/HyperDesk-iOS-arm64-v3.0.3.ipa) |
 
 > **提示**：Windows / macOS 桌面版同时支持作为**被控端**（被其他设备远程控制）和**控制端**（远程控制其他主机），安装一个程序即可满足双向需求。
@@ -160,7 +160,8 @@ Windows / Mac 版装一个程序就能既当被控端又当控制端，手机装
 
 ## 版本更新
 
-* **v3.2.5（已撤回）**（Windows / Android）：该版本存在问题，已撤回，当前版本回退至 v3.1.0，请勿下载安装。原更新内容：移动端秒开冷启动与 120Hz 流畅渲染，电脑端界面轻量化改版，新增 3D 相对鼠标模式；双路连接与中继切换更稳，虚拟显示驱动升级，「关于」页面藏有隐藏彩蛋。
+* **v3.2.7**（Windows / Android）：移动端秒开冷启动、主页顶栏统一与 120Hz 流畅渲染；无线扩展屏横屏适配修复，电脑端界面轻量化改版，新增 3D 相对鼠标模式；双路连接与中继切换更稳，虚拟显示驱动升级、144Hz 可保持；「关于」页面藏有隐藏彩蛋；修复已知问题，多项界面细节与稳定性修复。
+* **v3.2.5（已撤回）**（Windows / Android）：该版本存在问题，已撤回并由 v3.2.7 修复替代，请勿下载安装。原更新内容：移动端秒开冷启动与 120Hz 流畅渲染，电脑端界面轻量化改版，新增 3D 相对鼠标模式；双路连接与中继切换更稳，虚拟显示驱动升级，「关于」页面藏有隐藏彩蛋。
 * **v3.2.3**（Windows / Android）：移动端界面重构与新手引导，新增无线扩展屏，连接与解码稳定性改进。
 * **v3.1.0**（Windows / Android）：新增 HarmonyOS 客户端支持与首次启动新手引导，跨平台体验改进，多项稳定性修复。
 * **v3.0.3**（Windows / Android）：修复连上却不出画面、黑屏不恢复的问题，复杂网络下连接更稳。
